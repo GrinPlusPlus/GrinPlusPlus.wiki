@@ -20,4 +20,4 @@ Grin++ is heavily modularized, and was built to be able to scale with the Grin n
 * **June 2018** - Official 1.0.0 Release
 
 ## High-Level Design
-![Node Project Structure](https://www.lucidchart.com/publicSegments/view/c31f6925-2a44-4839-8ca0-6ecfa4da4f75/image.png)
+[ ![Node Project Structure](https://www.lucidchart.com/publicSegments/view/c31f6925-2a44-4839-8ca0-6ecfa4da4f75/image.png) ](https://www.lucidchart.com/publicSegments/view/c31f6925-2a44-4839-8ca0-6ecfa4da4f75/image.png)
