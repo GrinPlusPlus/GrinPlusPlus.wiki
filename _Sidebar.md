@@ -1,0 +1,11 @@
+**Wallet**
+- [[Getting Started|Getting-Started]]
+    - [[Creating a Wallet|Create-Wallet]]
+    - [[Restoring a Wallet|Restore-Wallet]]
+    - [[Opening a Wallet|Open-Wallet]]
+    - [[Sending Grins|Sending]]
+        - [[Sending via File|Sending-File]]
+        - [[Sending via HTTP|Sending-HTTP]]
+    - [[Receiving Grins|Receiving]]
+        - [[Receiving via File|Receiving-File]]
+        - [[Receiving via HTTP|Receiving-HTTP]]
