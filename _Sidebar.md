@@ -9,3 +9,5 @@
     - [[Receiving Grins|Receiving]]
         - [[Receiving via File|Receiving-File]]
         - [[Receiving via HTTP|Receiving-HTTP]]
+- [[Technical Design|Technical-Design]]
+    - [[Owner APIs|Owner-APIs]]
