@@ -1,4 +1,4 @@
-Creates a slate/transaction to send to the recipient(s).
+Populates the receiver's outputs & partial signature in a slate/transaction.
 
 **URL** : `/v1/wallet/owner/receive_tx`
 
