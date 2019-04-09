@@ -18,6 +18,3 @@ Grin++ is heavily modularized, and was built to be able to scale with the Grin n
 * **May 2019** - Add ability to create and spend Multi-sig outputs
 * **May 2019** - Mac & Linux support
 * **June 2019** - Official 1.0.0 Release
-
-## High-Level Design
-[ ![Node Project Structure](https://www.lucidchart.com/publicSegments/view/947aed36-71e0-49fa-85a0-3d0fdd9e760a/image.png) ](https://www.lucidchart.com/publicSegments/view/947aed36-71e0-49fa-85a0-3d0fdd9e760a/image.png)
