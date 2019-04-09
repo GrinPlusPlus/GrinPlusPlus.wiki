@@ -12,13 +12,13 @@ Creates a slate/transaction to send to the recipient(s).
 
 **Request Body:**
 
-```json
+```
 {
-    "amount" : <Required - number of nanogrins to send>,
-    "fee_base" : <Required - nanogrin fee per calculated tx weight(typically 1000000)>,
-    "selection_strategy" : <Required - this field is in progress - "ALL" is currently the only accepted value>,
-    "change_outputs" : <Optional - number of change outputs to create - default is 1>,
-    "message" : <Optional - message to sign>
+    "amount" : u64(required),
+    "fee_base" : u64(required),
+    "selection_strategy" : string(required), // Currently accepted values: "ALL"
+    "change_outputs" : u64(optional),
+    "message" : string(optional)
 }
 ```
 
