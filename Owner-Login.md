@@ -5,8 +5,8 @@ Used to open a wallet and retrieve a session token for use with future calls dur
 **Method** : `POST`
 
 **Headers**
-* username(string): The username that was used to create the wallet.
-* password(string): The user's password. Since the password is transmitted as plaintext, future versions will require https.
+* **username**(string): The username that was used to create the wallet.
+* **password**(string): The user's password. Since the password is transmitted as plaintext, future versions will require https.
 
 **Request Body:** None/Empty
 
