@@ -1,5 +1,3 @@
-# Login
-
 Used to open a wallet and retrieve a session token for use with future calls during the remainder of the user's session.
 
 **URL** : `/v1/wallet/owner/login`
