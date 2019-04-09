@@ -3,24 +3,24 @@
 
 #### Wallet Actions
 
-* [Create Wallet](Owner-Create-Wallet) : `POST /v1/wallet/owner/create_wallet`
-* [Restore Wallet](Owner-Restore-Wallet) : `POST /v1/wallet/owner/restore_wallet`
-* [Update Wallet](Owner-Update-Wallet) : `POST /v1/wallet/owner/update_wallet`
-* [Login](Owner-Login) : `POST /v1/wallet/owner/login`
-* [Logout](Owner-Logout) : `POST /v1/wallet/owner/logout`
+* [Create Wallet](Create-Wallet-API) : `POST /v1/wallet/owner/create_wallet`
+* [Restore Wallet](Restore-Wallet-API) : `POST /v1/wallet/owner/restore_wallet`
+* [Update Wallet](Update-Wallet-API) : `POST /v1/wallet/owner/update_wallet`
+* [Login](Login-API) : `POST /v1/wallet/owner/login`
+* [Logout](Logout-API) : `POST /v1/wallet/owner/logout`
 
 #### Transaction building & posting
 
-* [Send Transaction](Owner-Send-Transaction) : `POST /v1/wallet/owner/issue_send_tx`
-* [Receive Transaction](Owner-Receive-Transaction) : `POST /v1/wallet/owner/receive_tx`
-* [Finalize Transaction](Owner-Finalize-Transaction) : `POST /v1/wallet/owner/finalize_tx`
-* [Cancel Transaction](Owner-Cancel-Transaction) : `POST /v1/wallet/owner/cancel_tx`
-* [Post Transaction](Owner-Post-Transaction) : `POST /v1/wallet/owner/post_tx`
-* [Repost Transaction](Owner-Repost-Transaction) : `POST /v1/wallet/owner/repost_tx`
+* [Send Transaction](Send-Transaction-API) : `POST /v1/wallet/owner/issue_send_tx`
+* [Receive Transaction](Receive-Transaction-API) : `POST /v1/wallet/owner/receive_tx`
+* [Finalize Transaction](Finalize-Transaction-API) : `POST /v1/wallet/owner/finalize_tx`
+* [Cancel Transaction](Cancel-Transaction-API) : `POST /v1/wallet/owner/cancel_tx`
+* [Post Transaction](Post-Transaction-API) : `POST /v1/wallet/owner/post_tx`
+* [Repost Transaction](Repost-Transaction-API) : `POST /v1/wallet/owner/repost_tx`
 
 #### Wallet Info
 
-* [Accounts](Owner-Accounts) : `GET /v1/wallet/owner/accounts`
-* [Node Height](Owner-Node-Height) : `GET /v1/wallet/owner/node_height`
-* [Wallet Summary](Owner-Wallet-Summary) : `GET /v1/wallet/owner/retrieve_summary_info`
-* [Wallet Transactions](Owner-Wallet-Transactions) : `GET /v1/wallet/owner/retrieve_txs`
+* [Accounts](Accounts-API) : `GET /v1/wallet/owner/accounts`
+* [Node Height](Node-Height-API) : `GET /v1/wallet/owner/node_height`
+* [Wallet Summary](Wallet-Summary-API) : `GET /v1/wallet/owner/retrieve_summary_info`
+* [Wallet Transactions](Wallet-Transactions-API) : `GET /v1/wallet/owner/retrieve_txs`
