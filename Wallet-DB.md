@@ -52,8 +52,8 @@ Stores secret information used when building a slate.
 | Field           | Type   | Description                                                       |
 |-----------------|--------|-------------------------------------------------------------------|
 | Version         | u8     | Indicates the serialization format. Current version is 0.         |
-| Blinding Factor | u8[32] | Blinding factor XOR'd with blake2b(masterSeed|slate UUID|"blind") |
-| Nonce           | u8[32] | Nonce XOR'd with blake2b(masterSeed|slate UUID|"nonce")           |
+| Blinding Factor | u8[32] | Blinding factor XOR'd with blake2b(masterSeed+slate UUID+"blind") |
+| Nonce           | u8[32] | Nonce XOR'd with blake2b(masterSeed+slate UUID+"nonce")           |
 
 
 ## TX
@@ -93,7 +93,7 @@ One entry for each output belonging to the wallet.
 | Version         | u8     | Indicates the encryption/serialization format. Current version is 0.     |
 | KeyChainPath    | str    | BIP32 path to the address used to generate the address. Example: m/0/0/7 |
 | Blinding Factor | u8[32] | Blinding factor used when generating the output.                         |
-| Output          |        | Output in the protocol serialization format (features|commit|rangeproof) |
+| Output          |        | Output in the protocol serialization format (features+commit+rangeproof) |
 | Amount          | u64    | Transaction amount in nanogrins.                                         |
 | MMR Index       | u64    | MMR index of the output. 0 if not yet confirmed.                         |
 | Block Height    | u64    | Block the output was included in.                                        |
@@ -107,4 +107,4 @@ The values in the `TX` and `OUTPUT` tables are serialized in the below specified
 |----------------|---------|------------------------------------------------------------------------|
 | Version        | u8      | Indicates the encryption/serialization format. Current version is 0.   |
 | IV             | u8[16]  | Randomly generated initialization vector.                              |
-| Encrypted data | vec<u8> | Data encrypted using AES256 with blake2b(masterSeed|nonce) as the key. |
+| Encrypted data | vec<u8> | Data encrypted using AES256 with blake2b(masterSeed+nonce) as the key. |
