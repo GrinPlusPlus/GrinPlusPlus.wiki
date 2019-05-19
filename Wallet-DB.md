@@ -1,5 +1,3 @@
-# Wallet Database
-
 The wallet uses a RocksDB database, located by default at `%userprofile%\.GrinPP\MAINNET\WALLET`.
 
 As of 0.4.0, there are 6 tables(column families) used by the Grin++ wallet:
