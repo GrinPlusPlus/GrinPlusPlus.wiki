@@ -107,4 +107,4 @@ The values in the `TX` and `OUTPUT` tables are serialized in the below specified
 |----------------|---------|------------------------------------------------------------------------|
 | Version        | u8      | Indicates the encryption/serialization format. Current version is 0.   |
 | IV             | u8[16]  | Randomly generated initialization vector.                              |
-| Encrypted data | vec<u8> | Data encrypted using AES256 with key of either "WALLET_TX" or "OUTPUT" |
+| Encrypted data | vec<u8> | Data encrypted using AES256 with blake2b(masterSeed|nonce) as the key. |
