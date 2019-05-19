@@ -26,3 +26,4 @@
         - [[Node Height|Node-Height-API]]
         - [[Wallet Summary|Wallet-Summary-API]]
         - [[Wallet Transactions|Wallet-Transactions-API]]
+    - [[Database Schema|Database]]
