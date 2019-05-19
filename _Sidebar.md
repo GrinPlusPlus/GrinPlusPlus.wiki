@@ -27,3 +27,4 @@
         - [[Wallet Summary|Wallet-Summary-API]]
         - [[Wallet Transactions|Wallet-Transactions-API]]
     - [[Database Schema|Database]]
+        - [[Wallet DB|Wallet-DB]]
