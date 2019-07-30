@@ -14,7 +14,6 @@ Grin++ is heavily modularized, and was built to be able to scale with the Grin n
 * ~~**Feb 2019** - Beta release of the Grin++ node~~
 * ~~**Mar 2019** - Beta release of the Grin++ wallet (floonet-only)~~
 * ~~**Apr 2019** - Grinbox & HTTP support~~
-* **June 2019** - Mac & Linux support
-* **June 2019** - Official 1.0.0 Release
-* **July 2019** - Support sending/receiving transactions over a built-in i2p client & router
-* **July 2019** - Add ability to create and spend Multi-sig outputs
+* ~~**June 2019** - Mac & Linux support~~
+* **August 2019** - GrinJoin support
+* **September 2019** - Support sending/receiving transactions over a built-in i2p client & router
