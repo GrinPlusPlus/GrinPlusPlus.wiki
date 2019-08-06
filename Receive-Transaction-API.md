@@ -7,7 +7,10 @@ Populates the receiver's outputs & partial signature in a slate/transaction.
 **Headers**
 * **session_token**(string): The user's session token in base64.
 
-**Request Body:** A v0 slate in JSON format. v1 slates(grin 1.1.0+) are not yet supported.
+**Request Body:**
+* **slate**: A v2 slate in JSON format.
+* **message**(string): Optional message to sign
+* **address**(string): Optional address the txn was sent from.
 
 ## Responses
 ### Success
