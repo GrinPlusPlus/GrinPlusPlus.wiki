@@ -17,4 +17,4 @@ Populates the receiver's outputs & partial signature in a slate/transaction.
 
 **Code** : `200 OK`
 
-**Content:** Returns a v0 slate in JSON format
+**Content:** Returns a v2 slate in JSON format
