@@ -28,3 +28,4 @@
         - [[Wallet Transactions|Wallet-Transactions-API]]
     - [[Database Schema|Database]]
         - [[Wallet DB|Wallet-DB]]
+        - [[Block DB|Block-DB]]
