@@ -19,7 +19,9 @@ Used to open a wallet and retrieve a session token for use with future calls dur
 
 ```json
 {
-    "session_token": "yU7BcnCsS2MskgBPLzAVEJTI/8gyMnoYKMnyv93J4LsllRGHzhuW59XDjMI="
+    "session_token": "yU7BcnCsS2MskgBPLzAVEJTI/8gyMnoYKMnyv93J4LsllRGHzhuW59XDjMI=",
+    "tor_address": "3ngg5chiucyvjxaymy46fypqbr3nfskj2lluygnz6hqys5lwxrcpqzad",
+    "listener_port": 15873
 }
 ```
 
