@@ -2,7 +2,7 @@ Used to create a new user/wallet.
 
 **URL** : `/v2`
 
-**Method** : `POST`
+**Method** : `create_wallet`
 
 **Params**
 * **username**(string): The username that will uniquely identify the wallet.
