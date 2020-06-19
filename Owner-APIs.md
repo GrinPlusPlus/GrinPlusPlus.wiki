@@ -6,11 +6,11 @@ You may notice these APIs are often inconsistent, and not very restful. I apolog
 
 #### Wallet Actions
 
-* [Create Wallet](Create-Wallet-API) : `POST /v1/wallet/owner/create_wallet`
-* [Restore Wallet](Restore-Wallet-API) : `POST /v1/wallet/owner/restore_wallet`
+* [Create Wallet](Create-Wallet-API) : `POST /v2`
+* [Restore Wallet](Restore-Wallet-API) : `POST /v2`
 * [Update Wallet](Update-Wallet-API) : `POST /v1/wallet/owner/update_wallet`
-* [Login](Login-API) : `POST /v1/wallet/owner/login`
-* [Logout](Logout-API) : `POST /v1/wallet/owner/logout`
+* [Login](Login-API) : `POST /v2`
+* [Logout](Logout-API) : `POST /v2`
 
 #### Transaction building & posting
 
