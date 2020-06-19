@@ -19,7 +19,7 @@ Used to create a new user/wallet.
   "params": {
     "username": "David",
     "password": "P@ssw0rd123!",
-    "num_seed_words": 24
+    "wallet_seed": "agree muscle erase plunge grit effort provide electric social decide include whisper tunnel dizzy bean tumble play robot fire verify program solid weasel nuclear"
   }
 }
 ```
