@@ -9,7 +9,7 @@ Used to create a new user/wallet.
 * **password**(string): The user's password. Since the password is transmitted as plaintext, future versions will require https.
 * **num_seed_words**(12|15|18|21|24): The wallet seed length.
 
-**Request (Example)**
+**Request**
 
 ```json
 {
@@ -24,12 +24,7 @@ Used to create a new user/wallet.
 }
 ```
 
-## Responses
-### Success
-
-**Code** : `200 OK`
-
-**Content example**
+**Response**
 
 ```json
 {
@@ -45,33 +40,3 @@ Used to create a new user/wallet.
 ```
 
 ***
-
-### Internal Error
-
-**Condition** : If 'username' already exists.
-
-**Code** : `500 Internal Server Error`
-
-**Content** :
-
-```
-"Username already exists."
-```
-
-***
-
-### Bad Request
-
-**Condition** : If 'username' or 'password' is missing.
-
-**Code** : `400 BAD REQUEST`
-
-**Content** :
-
-```
-"username missing"
-```
-
-```
-"password missing"
-```
