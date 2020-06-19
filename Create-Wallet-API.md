@@ -7,7 +7,7 @@ Used to create a new user/wallet.
 **Params**
 * **username**(string): The username that will uniquely identify the wallet.
 * **password**(string): The user's password. Since the password is transmitted as plaintext, future versions will require https.
-* **num_seed_words**(12|15|18|21|24): The wallet seed length (.
+* **num_seed_words**(12|15|18|21|24): The wallet seed length.
 
 **Request (Example)**
 
