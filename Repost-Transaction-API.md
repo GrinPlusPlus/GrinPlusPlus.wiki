@@ -7,6 +7,7 @@ Cancel Transaction.
 **Params**
 * **session_token**(string): The user's session token in base64.
 * **tx_id**(string): Transaction ID.
+* **method**(STEM|JOIN): Transaction Repost method.
 
 **Request**
 
@@ -17,7 +18,8 @@ Cancel Transaction.
   "id": 1,
   "params": {
     "session_token": "mFHve+/CFsPuQf1+Anp24+R1rLZCVBIyKF+fJEuxAappgT2WKMfpOiNwvRk=",
-    "tx_id": "1234"
+    "tx_id": "1234",
+    "method": "STEM"
   }
 }
 ```
