@@ -1,8 +1,8 @@
-Ends the logged-in user's session.
+Get wallet seed.
 
 **URL** : `/v2`
 
-**Method** : `delete_wallet`
+**Method** : `get_wallet_seed`
 
 **Params**
 * **username**(string): The username that was used to create the wallet.
@@ -13,7 +13,7 @@ Ends the logged-in user's session.
 ```json
 {
   "jsonrpc": "2.0",
-  "method": "delete_wallet",
+  "method": "get_wallet_seed",
   "id": 1,
   "params": {
     "username": "David",
