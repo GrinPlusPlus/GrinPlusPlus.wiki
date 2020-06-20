@@ -4,7 +4,7 @@ You may notice these APIs are often inconsistent, and not very restful. I apolog
 
 ***NOTE: Grin++ is still in beta, so these APIs are subject to change in future releases***.
 
-#### Owner RPC APIs
+### Owner RPC APIs
 
 * [Create Wallet](Create-Wallet-API) : `POST /v2`
 * [Restore Wallet](Restore-Wallet-API) : `POST /v2`
