@@ -1,31 +1,32 @@
 Ends the logged-in user's session.
 
-**URL** : `/v1/wallet/owner/logout`
+**URL** : `/v2`
 
-**Method** : `POST`
+**Method** : `logout`
 
-**Headers**
+**Params**
 * **session_token**(string): The user's session token in base64.
 
-**Request Body:** None/Empty
 
-## Responses
-### Success
+**Request**
 
-**Code** : `200 OK`
-
-**Content:** None/Empty
-
-***
-
-### Unauthorized
-
-**Condition** : If 'session_token' is missing or invalid.
-
-**Code** : `401 UNAUTHORIZED`
-
-**Content** :
-
+```json
+{
+  "jsonrpc": "2.0",
+  "method": "logout",
+  "id": 1,
+  "params": {
+    "session_token": "mFHve+/CFsPuQf1+Anp24+R1rLZCVBIyKF+fJEuxAappgT2WKMfpOiNwvRk="
+  }
+}
 ```
-"session_token is missing or invalid."
+
+**Response**
+
+```json
+{
+  "id": 1,
+  "jsonrpc": "2.0",
+  "result": {}
+}
 ```
