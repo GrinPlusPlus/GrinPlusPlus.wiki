@@ -1,4 +1,4 @@
-Cancel Transaction.
+Repost Transaction.
 
 **URL** : `/v2`
 
