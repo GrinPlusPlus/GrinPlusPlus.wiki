@@ -2,7 +2,7 @@
 
 Feel free to log an issue for any inconsistencies you find, or for any APIs that are missing that you would find valuable.
 
-### Owner RPC APIs
+#### RPC APIs
 
 * [Create Wallet](Create-Wallet-API) : `POST /v2`
 * [Restore Wallet](Restore-Wallet-API) : `POST /v2`
@@ -19,7 +19,7 @@ Feel free to log an issue for any inconsistencies you find, or for any APIs that
 * [Finalize](Finalize-API) : `POST /v2`
 * [Get Wallet Address](Get-Wallet-Address-API) : `POST /v2`
 
-### Owner APIs
+#### Owner APIs
 
 * [Update Wallet](Update-Wallet-API) : `POST /v1/wallet/owner/update_wallet`
 
