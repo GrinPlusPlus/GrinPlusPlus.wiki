@@ -1,8 +1,6 @@
-### The following are the wallet owner APIs as of Grin++ v0.3.1. 
+### The following are the wallet owner APIs as of Grin++ v1.0.6. 
 
-You may notice these APIs are often inconsistent, and not very restful. I apologize for that, and do intend on cleaning these up before the official release. Feel free to log an issue for any inconsistencies you find, or for any APIs that are missing that you would find valuable.
-
-***NOTE: Grin++ is still in beta, so these APIs are subject to change in future releases***.
+Feel free to log an issue for any inconsistencies you find, or for any APIs that are missing that you would find valuable.
 
 ### Owner RPC APIs
 
