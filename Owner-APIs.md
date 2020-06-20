@@ -10,6 +10,16 @@ You may notice these APIs are often inconsistent, and not very restful. I apolog
 * [Restore Wallet](Restore-Wallet-API) : `POST /v2`
 * [Login](Login-API) : `POST /v2`
 * [Logout](Logout-API) : `POST /v2`
+* [Delete Wallet](Delete-Wallet-API) : `POST /v2`
+* [Get Wallet Seed](Get-Wallet-Seed-API) : `POST /v2`
+* [Cancel Transaction](Cancel-Transaction-API) : `POST /v2`
+* [Repost Transaction](Repost-Transaction-API) : `POST /v2`
+* [List Transactions](List-Transactions-API) : `POST /v2`
+* [Estimate Transaction Fee](Estimate-Transaction-Fee-API) : `POST /v2`
+* [Send](Send-API) : `POST /v2`
+* [Receive](Receive-API) : `POST /v2`
+* [Finalize](Finalize-API) : `POST /v2`
+* [Get Wallet Address](Get-Wallet-Address-API) : `POST /v2`
 
 ### Owner APIs
 
