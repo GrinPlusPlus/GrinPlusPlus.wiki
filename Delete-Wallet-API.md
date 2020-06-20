@@ -1,4 +1,4 @@
-Ends the logged-in user's session.
+Delete wallet.
 
 **URL** : `/v2`
 
