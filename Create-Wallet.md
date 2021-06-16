@@ -9,7 +9,7 @@ Creating a new user is simple:
 
 1) From the main screen, shown below, click `CREATE WALLET`.
 
-![Main Screen](https://github.com/GrinPlusPlus/GrinPlusPlus.github.io/blob/master/wiki/create/MainScreen.png?raw=true)
+![Main Screen](https://raw.githubusercontent.com/GrinPlusPlus/GrinPlusPlus.github.io/master/wiki/create/MainScreen.png)
 
 -----------------------------
 
