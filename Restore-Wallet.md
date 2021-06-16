@@ -4,15 +4,15 @@ If you already have a grin wallet, but want to start enjoying the speed, securit
 
 1) From the main screen, click `RESTORE WALLET`.
 
-![Main Screen](https://raw.githubusercontent.com/GrinPlusPlus/GrinPlusPlusUI/develop/docs/screenshots/MainScreen.png)
+![Main Screen](https://raw.githubusercontent.com/GrinPlusPlus/GrinPlusPlus.github.io/master/wiki/restore/MainScreen.png)
 
 -----------------------------
 
 2) Enter the username of your choice, and choose a **secure** password. After entering your credentials, populate the `Wallet Words` section with the 12-24 words you were asked to write down when you first created your wallet. Make sure all of the words are spelled correctly, and there is a single space between each word.
 
-Once all of the information is entered, click`RESTORE ACCOUNT`.
+Once all of the information is entered, click`RESTORE WALLET`.
 
-![Restore Account](https://raw.githubusercontent.com/GrinPlusPlus/GrinPlusPlusUI/develop/docs/screenshots/RestoreWallet/RestoreAccount.png)
+![Restore Account](https://raw.githubusercontent.com/GrinPlusPlus/GrinPlusPlus.github.io/master/wiki/restore/RestoreWallet.png)
 
 -----------------------------
 
@@ -20,4 +20,4 @@ Once all of the information is entered, click`RESTORE ACCOUNT`.
 
 **NOTE:** Although Grin++ is lightning fast, and syncs anywhere from 2x-5x faster than any other client, it still takes a few minutes to download the entire blockchain. If this process isn't complete, some of your grins may not be restored yet. Once syncing is complete (indicated by the green 'running' status in the lower left), simply click the `REFRESH` button and in less than 5 seconds, the entire blockchain will be scanned for any missing grins belonging to you.
 
-![Account Restored](https://raw.githubusercontent.com/GrinPlusPlus/GrinPlusPlusUI/develop/docs/screenshots/RestoreWallet/AccountRestored.png)
+![Account Restored](https://raw.githubusercontent.com/GrinPlusPlus/GrinPlusPlus.github.io/master/wiki/restore/WalletRestored.png)
