@@ -2,7 +2,7 @@
 
 ## Release 1.2.6
 
-<a href="https://linkify.me/RVLKa3n"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/RVLKa3n">Grin++ for Windows</a>
+<a href="https://linkify.me/978Cw14"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/978Cw14">Grin++ for Windows</a>
 
 <a href="https://github.com/GrinPlusPlus/GrinPlusPlus/releases"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/GrinPlusPlus/GrinPlusPlus/releases">Grin++ for Mac</a>
 
