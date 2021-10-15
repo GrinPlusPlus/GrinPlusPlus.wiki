@@ -1,38 +1,56 @@
-# Welcome to the Grin++ wiki!
+## Installation, Documentation and Examples
 
-## Release 1.2.6
-
-<a href="https://linkify.me/978Cw14"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/978Cw14">Grin++ for Windows</a>
+<a href="https://linkify.me/N8KTI7l"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/N8KTI7l">Grin++ for Windows</a>
 
 <a href="https://github.com/GrinPlusPlus/GrinPlusPlus/releases"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/GrinPlusPlus/GrinPlusPlus/releases">Grin++ for Mac</a>
 
 <a href="https://github.com/GrinPlusPlus/GrinPlusPlus/releases"><img src="https://www.rvmis.com/vendor/Tux.svg.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/GrinPlusPlus/GrinPlusPlus/releases">Grin++ for Linux</a>
 
 
+Grin++ is currently the **only** non-custodial Grin wallet that supports creating wallets for multiple users. There's no limit to how many users you can create, and creating a new user takes just a few seconds! 
 
-[![Build status](https://ci.appveyor.com/api/projects/status/h3v3ap1kswi1tyyt?svg=true)](https://ci.appveyor.com/project/sdottaka/winmerge/build/artifacts)
-[![CI](https://github.com/WinMerge/winmerge/workflows/CI/badge.svg)](https://github.com/WinMerge/winmerge/actions)
-[![Github Releases All](https://img.shields.io/github/downloads/winmerge/winmerge/total.svg)](https://github.com/WinMerge/winmerge/releases/latest)
-[![Join the chat at https://gitter.im/consensys/truffle](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/consensys/truffle?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
-[![Coverage Status](https://coveralls.io/repos/github/trufflesuite/truffle/badge.svg)](https://coveralls.io/github/trufflesuite/truffle)
+Unlike the core wallet, which stores most of your transaction information in *plaintext* by default, all account information & transactions in Grin++ are always encrypted using AES256, coupled with a state-of-the-art PBKDF, to prevent leaking your privacy to other users of the PC.
 
+**If your wallet database was somehow leaked or stolen, the only thing anyone could ever learn from it is your username. Now ***that's*** privacy!**
 
+-----------------------------
+Creating a new user is simple:
 
+1) From the main screen, shown below, click `CREATE WALLET`.
 
+![Main Screen](https://raw.githubusercontent.com/GrinPlusPlus/GrinPlusPlus.github.io/master/wiki/create/MainScreen.png)
 
+-----------------------------
 
-## What is Grin++?
+2) Enter a username and a *secure* password. Even though strong encryption is used to protect all of your information, encryption will only ever be as strong as your password. 
+**NOTE:** The password *is* case-sensitive.
 
-Grin++ was designed and coded to be secure, fast, and reliable. It serves as a robust backend for lightning fast desktop, mobile, and server applications to be built on top of.
+After you've entered all information, click `CREATE WALLET`.
 
-Grin++ is heavily modularized, and was built to be able to scale with the Grin network. Components were designed with a clear separation of concerns using simple, easy-to-use APIs. This makes it straight-forward for users to build custom, drop-in implementations of any one of the components to better suit their needs.
+![Create Wallet](https://raw.githubusercontent.com/GrinPlusPlus/GrinPlusPlus.github.io/master/wiki/create/CreateWallet.png)
 
-## Roadmap
+-----------------------------
 
-* ~~**Dec 2018** - Open-source the in-progress code~~
-* ~~**Feb 2019** - Beta release of the Grin++ node~~
-* ~~**Mar 2019** - Beta release of the Grin++ wallet (floonet-only)~~
-* ~~**Apr 2019** - Grinbox & HTTP support~~
-* ~~**June 2019** - Mac & Linux support~~
-* **August 2019** - GrinJoin support
-* **September 2019** - Support sending/receiving transactions over a built-in i2p client & router
+3) If your account is created successfully, you'll be met with a dialog that contains your 24 randomly chosen words, often referred to as your "wallet seed" or "recovery phrase." **YOU MUST WRITE THIS DOWN!** Write it down on paper, and keep it in a safe place. **DO NOT** store it digitally. If anything ever happens to your wallet data (hard-drive crash, backup failure, accidental deletion, file corruption, etc.), the only way to restore your wallet's funds is by using this recovery phrase.
+
+Once you've written down the 24 words, click `CONTINUE`.
+
+![Display Wallet Seed](https://raw.githubusercontent.com/GrinPlusPlus/GrinPlusPlus.github.io/master/wiki/create/DisplayWalletSeed.png)
+
+-----------------------------
+
+4) It's now time to verify that you wrote the words down. You'll notice a few of the words are missing. Using the words you wrote down as reference, fill out the missing words.
+
+![Missing Words](https://raw.githubusercontent.com/GrinPlusPlus/GrinPlusPlus.github.io/master/wiki/create/MissingWords.png)
+
+-----------------------------
+
+5) Once you've re-populated all of the missing words, click `CONTINUE` to complete the wallet creation process.
+
+![Words Populated](https://raw.githubusercontent.com/GrinPlusPlus/GrinPlusPlus.github.io/master/wiki/create/EnteredWords.png)
+
+-----------------------------
+
+**CONGRATULATIONS!** You're now ready to start sending and receiving grins! Refer to the "Sending Grins" and "Receiving Grins" sections of the wiki to learn how to take full advantage of the financial privacy and scalability that only mimblewimble provides.
+
+![Successfully Created](https://raw.githubusercontent.com/GrinPlusPlus/GrinPlusPlus.github.io/master/wiki/create/WalletCreated.png)
