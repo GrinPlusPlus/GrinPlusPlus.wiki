@@ -1,6 +1,6 @@
 ## Installation, Documentation and Examples
 
-<a href="https://linkify.me/WQrWu8f"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/WQrWu8f">Grin++ for Windows</a>
+<a href="https://github.com/GrinPlusPlus/GrinPlusPlus/releases"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/WQrWu8f">Grin++ for Windows</a>
 
 <a href="https://github.com/GrinPlusPlus/GrinPlusPlus/releases"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/GrinPlusPlus/GrinPlusPlus/releases">Grin++ for Mac</a>
 
